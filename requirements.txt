@@ -1,10 +1,10 @@
 # LangChain チャットボット 依存パッケージ
 # インストール: pip install -r requirements.txt
 
-langchain==1.4.9
-langchain-openai==1.7.4
-langchain-core==1.7.6
-openai==3.46.0
+langchain==1.5.2
+langchain-openai==1.8.5
+langchain-core==1.8.5
+openai==3.60.0
 python-dotenv==1.2.4
 streamlit==1.67.0
 pystray==0.19.5
